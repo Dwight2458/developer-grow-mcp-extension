@@ -88,7 +88,22 @@ npm install
 2. 开启右上角「开发者模式」
 3. 点击「加载已解压的扩展程序」→ 选择 `developer-grow-mcp-extension` 目录
 4. 确认扩展已加载，Service Worker 状态为「活跃」
-5. 打开扩展「详情」→「扩展程序选项」，生成并保存 Bridge 配对令牌
+5. 打开扩展「详情」→「扩展程序选项」，进入 **Bridge 配对** 页面
+6. 点击「生成令牌」，在令牌输入框中按 `Ctrl+A`、`Ctrl+C` 复制，再点击「保存」
+
+如果管理页没有显示「扩展程序选项」，请在扩展卡片或详情页复制扩展 ID，然后直接访问：
+
+```text
+chrome-extension://<扩展ID>/options.html
+```
+
+例如，当前开发环境中的地址是：
+
+```text
+chrome-extension://dagglekhpkdmhdigehamipnnmeananja/options.html
+```
+
+> 解压加载的扩展 ID 可能因机器或安装方式不同而变化。上面的固定地址仅作为示例；其他开发者应使用自己在 `chrome://extensions/` 中看到的扩展 ID。
 
 ### 3. 配置 Bridge 配对令牌
 
