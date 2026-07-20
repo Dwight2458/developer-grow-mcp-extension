@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HWC Growth MCP 设置</title>
+  <style>
+    body { font: 14px/1.5 system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; }
+    input { width: 100%; box-sizing: border-box; padding: 8px; font-family: monospace; }
+    button { margin: 12px 8px 0 0; padding: 8px 14px; }
+    #status { min-height: 1.5em; }
+  </style>
+</head>
+<body>
+  <h1>Bridge 配对</h1>
+  <p>生成或输入至少 32 个字符的随机令牌，并将同一值设置为启动 Bridge 时的 <code>MCP_BRIDGE_TOKEN</code>。</p>
+  <label for="bridgeToken">配对令牌</label>
+  <input id="bridgeToken" type="password" minlength="32" autocomplete="new-password">
+  <button id="generate" type="button">生成令牌</button>
+  <button id="save" type="button">保存</button>
+  <p id="status" role="status"></p>
+  <script src="options.js"></script>
+</body>
+</html>

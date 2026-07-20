@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "HWC Growth Center MCP Server",
+  "version": "1.0.0",
+  "description": "华为云开发者成长中心MCP工具集，为Agent提供签到、任务查询、积分兑换等能力",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://developer.huaweicloud.com/*",
+    "https://devdata.huaweicloud.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://developer.huaweicloud.com/grow*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "HWC Growth MCP"
+  }
+}

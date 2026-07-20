@@ -1,0 +1,36 @@
+{
+  "name": "hwc-grow-mcp",
+  "version": "1.0.0",
+  "description": "华为云开发者成长中心 MCP 工具集 — CLI + MCP Server",
+  "type": "module",
+  "main": "cli.mjs",
+  "bin": {
+    "hwc-grow": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "agent": "node cli.mjs agent",
+    "serve": "node bridge/server.js",
+    "test": "node --test test/*.test.mjs",
+    "test:bridge": "node bridge/test-bridge.js"
+  },
+  "files": [
+    "agent.mjs",
+    "background.js",
+    "bridge/server.js",
+    "cli.mjs",
+    "content.js",
+    "lib/",
+    "manifest.json",
+    "options.html",
+    "options.js",
+    "protocol/",
+    "tools/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
