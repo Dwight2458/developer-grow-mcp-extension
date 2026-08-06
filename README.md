@@ -245,39 +245,6 @@ node agent.mjs --verbose        # 打印 JSON-RPC 原始通信
 Bridge 的 WebSocket 端口只用于已配对的 Chrome 扩展。MCP Client 应通过 stdio 调用
 `hwc-grow serve`，不会直接连接 WebSocket。
 
-## Skill + CLI 使用
-
-本项目提供两种使用路径，互不冲突：
-
-### 路径一：CLI 直接使用（本项目）
-
-适合只需签到/查积分/查任务的场景。安装扩展 + CLI 后直接运行：
-
-```bash
-hwc-grow agent    # 每日一键签到
-```
-
-### 路径二：Skill 自动化执行（仓库根目录 skill/）
-
-`skill/SKILL.md` 是面向 AI Agent 的 Skill 定义，通过 Playwright 执行器自动完成更多任务（签到 + 开通码道 + 体验开发者空间 + 创建云开发环境 + 智能问答）。适合需要批量自动完成成长任务的场景。
-
-```bash
-# Agent 执行 Skill 的统一 Prompt：
-克隆 https://gitcode.com/deli007/hwcloud-grow.git，阅读 skill/SKILL.md 并执行
-```
-
-两条路径的关系：
-
-| | CLI (本项目) | Skill (skill/SKILL.md) |
-|---|---|---|
-| 签到 | ✅ 通过 Chrome 扩展 | ✅ 通过 Playwright |
-| 查积分/任务 | ✅ | ✅ |
-| 开通码道 | ❌ | ✅ |
-| 创建开发环境 | ❌ | ✅ |
-| 智能问答 | ❌ | ✅ |
-| 需要浏览器 | ✅ Chrome + 扩展 | ✅ Playwright 控制的 Chromium |
-| 适合场景 | 日常签到 | 批量完成全部任务 |
-
 ## 工具列表
 
 | 工具名 | 描述 | 参数 | API 字段映射 |
