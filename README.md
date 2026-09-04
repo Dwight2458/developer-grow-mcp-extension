@@ -78,7 +78,7 @@ developer-grow-mcp-extension/
 ### 1. 安装依赖
 
 ```bash
-cd tools/developer-grow-mcp-extension
+# 在仓库根目录 developer-grow-mcp-extension/ 下执行
 npm install
 ```
 
@@ -130,7 +130,7 @@ $env:MCP_BRIDGE_TOKEN = "扩展设置页中的令牌"
 ### 5. 安装 CLI（可选）
 
 ```bash
-cd tools/developer-grow-mcp-extension
+# 在仓库根目录 developer-grow-mcp-extension/ 下执行
 npm install -g .
 ```
 
